@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OUR ORIGINS - AGROOD FRESH</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,700;1,400&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#1e3a8c",
+                        "on-secondary-container": "#735d00",
+                        "surface-variant": "#e4e2de",
+                        "on-background": "#1b1c19",
+                        "surface-dim": "#dbdad5",
+                        "secondary-container": "#fed74e",
+                        "inverse-surface": "#30312e",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#4059ac",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#012019",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f2f1ec",
+                        "secondary-fixed-dim": "#e9c33c",
+                        "on-secondary-fixed-variant": "#564500",
+                        "on-primary-fixed": "#00164f",
+                        "surface": "#fbf9f4",
+                        "tertiary-fixed-dim": "#adcec2",
+                        "on-tertiary-fixed-variant": "#2e4c44",
+                        "tertiary-container": "#28463e",
+                        "secondary": "#725c00",
+                        "tertiary-fixed": "#c8eade",
+                        "inverse-primary": "#b6c4ff",
+                        "on-primary-container": "#91a9ff",
+                        "surface-bright": "#fbf9f4",
+                        "tertiary": "#113028",
+                        "on-primary-fixed-variant": "#264193",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f5f3ee",
+                        "on-surface-variant": "#444651",
+                        "surface-container-highest": "#e4e2de",
+                        "on-surface": "#1b1c19",
+                        "secondary-fixed": "#ffe081",
+                        "primary": "#002371",
+                        "background": "#fbf9f4",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c5c5d3",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#dce1ff",
+                        "surface-container-high": "#eae8e3",
+                        "outline": "#757683",
+                        "on-secondary-fixed": "#231b00",
+                        "error": "#ba1a1a",
+                        "surface-container": "#f0eee9",
+                        "on-tertiary-container": "#93b3a8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "gutter": "32px",
+                        "unit": "4px",
+                        "margin": "64px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Work Sans"],
+                        "headline-xl": ["Noto Serif"],
+                        "headline-md": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"],
+                        "label-caps": ["Work Sans"],
+                        "body-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+  [data-lang-btn] { transition: color 0.2s, font-weight 0.2s; cursor: pointer; }
+  [data-lang-btn].lang-active { color: #fed74e; font-weight: 600; }
+</style>
+</head>
+<body class="bg-[#FCFAF5] text-on-surface antialiased">
+<!-- ============ HEADER ============ -->
+<header class="absolute top-0 inset-x-0 bg-transparent w-full z-50">
+  <div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 md:px-12 py-6 md:py-12">
+    <a class="flex items-center" href="index.html">
+      <img alt="Agrood Fresh logo" class="h-12 md:h-20 w-auto object-contain" src="agrood-fresh.png"/>
+    </a>
+    <button id="mobile-menu-toggle" type="button" aria-label="Open menu" class="md:hidden text-white p-2" onclick="document.getElementById('mobile-menu').style.display='flex';">
+      <span class="material-symbols-outlined" style="font-size:32px;">menu</span>
+    </button>
+    <nav class="hidden md:flex gap-8 items-center">
+      <a class="border-b border-white pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white" href="origins.html" data-en="ORIGINS" data-es="ORÍGENES">ORIGINS</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="portfolio.html" data-en="PORTFOLIO" data-es="PORTAFOLIO">PORTFOLIO</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="markets.html" data-en="MARKETS" data-es="MERCADOS">MARKETS</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="impact.html" data-en="IMPACT" data-es="IMPACTO">IMPACT</a>
+    </nav>
+    <div class="hidden md:flex gap-4 items-center">
+      <div class="flex items-center gap-1 font-label-caps text-[11px] uppercase tracking-widest text-white/70">
+        <button type="button" data-lang-btn="en" onclick="setAgroodLang('en')" class="px-1 py-1 hover:text-white">EN</button>
+        <span class="text-white/30">/</span>
+        <button type="button" data-lang-btn="es" onclick="setAgroodLang('es')" class="px-1 py-1 hover:text-white">ES</button>
+      </div>
+      <a href="mailto:notify@agrood.com?subject=Inquiry%20-%20Agrood%20Fresh" class="px-6 py-3 text-white border font-label-caps text-label-caps uppercase hover:opacity-90 transition-opacity bg-primary-container border-primary-container" data-en="Inquire" data-es="Consultar">Inquire</a>
+    </div>
+  </div>
+</header>
+<!-- Mobile menu drawer -->
+<div id="mobile-menu" class="md:hidden fixed inset-0 bg-[#002371] z-[60] flex-col items-center justify-center gap-7 px-8" style="display:none;">
+  <button type="button" aria-label="Close menu" class="absolute top-6 right-6 text-white p-2" onclick="document.getElementById('mobile-menu').style.display='none';">
+    <span class="material-symbols-outlined" style="font-size:32px;">close</span>
+  </button>
+  <a href="origins.html" class="font-label-caps text-[14px] uppercase tracking-widest text-white" data-en="ORIGINS" data-es="ORÍGENES" onclick="document.getElementById('mobile-menu').style.display='none';">ORIGINS</a>
+  <a href="portfolio.html" class="font-label-caps text-[14px] uppercase tracking-widest text-white" data-en="PORTFOLIO" data-es="PORTAFOLIO" onclick="document.getElementById('mobile-menu').style.display='none';">PORTFOLIO</a>
+  <a href="markets.html" class="font-label-caps text-[14px] uppercase tracking-widest text-white" data-en="MARKETS" data-es="MERCADOS" onclick="document.getElementById('mobile-menu').style.display='none';">MARKETS</a>
+  <a href="impact.html" class="font-label-caps text-[14px] uppercase tracking-widest text-white" data-en="IMPACT" data-es="IMPACTO" onclick="document.getElementById('mobile-menu').style.display='none';">IMPACT</a>
+  <div class="flex items-center gap-2 mt-4 font-label-caps text-[12px] uppercase tracking-widest text-white/70">
+    <button type="button" data-lang-btn="en" onclick="setAgroodLang('en')" class="px-2 py-1 hover:text-white">EN</button>
+    <span class="text-white/30">/</span>
+    <button type="button" data-lang-btn="es" onclick="setAgroodLang('es')" class="px-2 py-1 hover:text-white">ES</button>
+  </div>
+  <a href="mailto:notify@agrood.com?subject=Inquiry%20-%20Agrood%20Fresh" class="mt-2 px-8 py-3 text-white border border-white/40 font-label-caps text-[12px] uppercase tracking-widest hover:opacity-90 transition-opacity bg-[#1E3A8C]" data-en="Inquire" data-es="Consultar" onclick="document.getElementById('mobile-menu').style.display='none';">Inquire</a>
+</div>
+<main class="flex-grow">
+<!-- HERO -->
+<section class="relative h-[75vh] min-h-[520px] md:h-[768px] w-full flex items-center justify-center bg-surface-dim">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Expansive aerial view of a lush green tropical plantation at sunrise with soft golden light hitting rows of crops, misty mountains in the background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQiCGLtFrSvylNrfcPDdfa9H0edjou5vAaLCnzdrmPqYgKbth_EL0-WYdXkOH1d-zbXLfnfgTFGZ6eOkZIHAgF3fjmNBRBijs1YxhDDhhLYkUQMvj2wHdYGDfO5fziqeykZ2nzmSodZtgJpDmHm56BeO-xq0dokVMWHCvd1_EOyZgrrZMdsrdfQS0P7depBNykUBrZmkhOjlolIIDLjajZVtbQPpRYdbzRlla76hN0S52mqFk32-XPH8WnGJ4nhLLk5TY_iQLDR8E');"></div>
+<div class="absolute inset-0 bg-black/30"></div>
+<div class="relative z-10 text-center px-gutter flex flex-col items-center">
+<span class="font-label-caps text-label-caps text-[#D4AA55] mb-6 block" data-en="OUR ORIGINS" data-es="NUESTROS ORÍGENES">OUR ORIGINS</span>
+<h1 class="font-headline-xl text-headline-xl text-on-primary mb-8 max-w-4xl" data-en="Four Countries. One Standard." data-es="Cuatro países. Un solo estándar.">Four Countries. One Standard.</h1>
+<p class="font-body-lg text-body-lg text-on-primary/90 tracking-wide">Costa Rica · Guatemala · Venezuela · Colombia</p>
+</div>
+</section>
+<!-- THE NETWORK -->
+<section class="max-w-container-max mx-auto px-gutter py-section-gap">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-[#D4AA55] block mb-4" data-en="HOW WE OPERATE" data-es="CÓMO OPERAMOS">HOW WE OPERATE</span>
+<h2 class="font-headline-lg text-headline-lg text-[#1E3A8C]" data-en="Direct production. Partner network." data-es="Producción directa. Red de aliados.">Direct production. Partner network.</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 relative">
+<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-[1px] bg-[#D4AA55]/30 -translate-x-1/2"></div>
+<div class="md:pr-8 text-center md:text-right">
+<h3 class="font-headline-md text-headline-md text-[#1E3A8C] mb-6" data-en="Production Points" data-es="Puntos de Producción">Production Points</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm ml-auto" data-en="5 production points Agrood directly operates, ensuring full control over quality, yield, and environmental stewardship from seed to harvest." data-es="5 puntos de producción operados directamente por Agrood, asegurando control total sobre la calidad, el rendimiento y el manejo ambiental desde la siembra hasta la cosecha.">5 production points Agrood directly operates, ensuring full control over quality, yield, and environmental stewardship from seed to harvest.</p>
+</div>
+<div class="md:pl-8 text-center md:text-left">
+<h3 class="font-headline-md text-headline-md text-[#1E3A8C] mb-6" data-en="Partner Fincas" data-es="Fincas Aliadas">Partner Fincas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mr-auto" data-en="A carefully vetted network of contracted growers strictly adhering to Agrood Fresh standards to supplement our direct supply." data-es="Una red cuidadosamente verificada de productores contratados que cumplen estrictamente los estándares de Agrood Fresh para complementar nuestro suministro directo.">A carefully vetted network of contracted growers strictly adhering to Agrood Fresh standards to supplement our direct supply.</p>
+</div>
+</div>
+</section>
+<!-- THE FOUR COUNTRIES -->
+<section class="max-w-container-max mx-auto px-gutter pb-section-gap">
+<!-- Block 1: Costa Rica -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center mb-section-gap">
+<div class="md:col-span-7">
+<img alt="Costa Rica banana plantation interior" class="w-full h-[500px] object-cover border border-[#E5E7EB]" src="costa-rica.jpg"/>
+</div>
+<div class="md:col-span-5 md:pl-8">
+<span class="font-label-caps text-label-caps text-outline mb-4 block" data-en="CENTRAL AMERICA" data-es="CENTROAMÉRICA">CENTRAL AMERICA</span>
+<h3 class="font-headline-lg text-headline-lg text-[#1E3A8C] mb-6">Costa Rica</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8" data-en="Production spread across multiple regions of Costa Rica — diversified locations engineered to maximize distinct weather windows and soil profiles, delivering premium Cavendish bananas and MD2 pineapples with reliable year-round supply." data-es="La producción se distribuye en múltiples regiones de Costa Rica — ubicaciones diversificadas pensadas para aprovechar distintas ventanas climáticas y perfiles de suelo, entregando banano Cavendish y piña MD2 premium con un suministro confiable durante todo el año.">Production spread across multiple regions of Costa Rica — diversified locations engineered to maximize distinct weather windows and soil profiles, delivering premium Cavendish bananas and MD2 pineapples with reliable year-round supply.</p>
+<div class="flex flex-col gap-4 border-t border-[#E5E7EB] pt-6">
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="PRODUCTION POINTS" data-es="PUNTOS DE PRODUCCIÓN">PRODUCTION POINTS</span>
+<span class="font-body-md text-body-md text-[#1E3A8C] font-medium">Agrifruta 1 · Agrifruta 2 · Platanera Río Sixaola</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="PARTNER FINCAS" data-es="FINCAS ALIADAS">PARTNER FINCAS</span>
+<span class="font-body-md text-body-md" data-en="20+ different groups" data-es="20+ grupos distintos">20+ different groups</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="KEY PRODUCTS" data-es="PRODUCTOS PRINCIPALES">KEY PRODUCTS</span>
+<span class="font-body-md text-body-md" data-en="Banana · Pineapple" data-es="Banano · Piña">Banana · Pineapple</span>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full h-[1px] bg-[#E5E7EB] mb-section-gap"></div>
+<!-- Block 2: Guatemala -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center mb-section-gap">
+<div class="md:col-span-5 md:pr-8 order-2 md:order-1">
+<span class="font-label-caps text-label-caps text-outline mb-4 block" data-en="CENTRAL AMERICA" data-es="CENTROAMÉRICA">CENTRAL AMERICA</span>
+<h3 class="font-headline-lg text-headline-lg text-[#1E3A8C] mb-6">Guatemala</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8" data-en="With fertile volcanic soils, a warm tropical climate, and consistent rainfall across its lowland regions, Guatemala provides ideal conditions for year-round banana cultivation and reliable export quality." data-es="Con suelos volcánicos fértiles, clima tropical cálido y lluvias constantes en sus regiones de tierras bajas, Guatemala ofrece condiciones ideales para el cultivo de banano todo el año y una calidad de exportación confiable.">With fertile volcanic soils, a warm tropical climate, and consistent rainfall across its lowland regions, Guatemala provides ideal conditions for year-round banana cultivation and reliable export quality.</p>
+<div class="flex flex-col gap-4 border-t border-[#E5E7EB] pt-6">
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="PRODUCTION POINTS" data-es="PUNTOS DE PRODUCCIÓN">PRODUCTION POINTS</span>
+<span class="font-body-md text-body-md text-[#1E3A8C] font-medium">Punte Rieles</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="PARTNER FINCAS" data-es="FINCAS ALIADAS">PARTNER FINCAS</span>
+<span class="font-body-md text-body-md" data-en="8+ different groups" data-es="8+ grupos distintos">8+ different groups</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="KEY PRODUCTS" data-es="PRODUCTOS PRINCIPALES">KEY PRODUCTS</span>
+<span class="font-body-md text-body-md" data-en="Banana" data-es="Banano">Banana</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 order-1 md:order-2 mb-8 md:mb-0">
+<img alt="Guatemala Plantation" class="w-full h-[500px] object-cover border border-[#E5E7EB]" data-alt="Worker inspecting crops in a vast agricultural field in Guatemala, deep green foliage under a bright clear sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlcR9soH1GXwoNbkEfSSROnR7p1EK111ZyCf45H1yxhml0VqHUNfDsxbb0JldPT-xIHoKy3g6evr8Pt9aYM_9ywNqQ7UXj5jhUJpx6UDcUIE7l8Waji8N5SBNAy7vgJty45ZiPEYjMy5IV75Lrhz6tjRWNMWx-mhxQwayDo64gku6mx1cCMOQ7Lm4H-E8Lw79h7pH2nnX7jb8Bl5jfgpfwxTxaE33R5pfzM386uZiDyk-UzlJhL-xC9Nva4E6UR-6J3ehdBSbIqec"/>
+</div>
+</div>
+<div class="w-full h-[1px] bg-[#E5E7EB] mb-section-gap"></div>
+<!-- Block 3: Venezuela -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center mb-section-gap">
+<div class="md:col-span-7">
+<img alt="La Perla banana plantation in Venezuela" class="w-full h-[500px] object-cover border border-[#E5E7EB]" src="laperla.png"/>
+</div>
+<div class="md:col-span-5 md:pl-8">
+<span class="font-label-caps text-label-caps text-outline mb-4 block" data-en="SOUTH AMERICA" data-es="SUDAMÉRICA">SOUTH AMERICA</span>
+<h3 class="font-headline-lg text-headline-lg text-[#1E3A8C] mb-6">Venezuela</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8" data-en="Around Lake Maracaibo, the warm tropical climate, fertile lowland soils, and consistent rainfall create excellent natural conditions for cultivating high-quality bananas with strong yields year-round." data-es="En el entorno del Lago de Maracaibo, el clima tropical cálido, los suelos fértiles de tierras bajas y las lluvias constantes crean condiciones naturales excelentes para cultivar banano de alta calidad con rendimientos sólidos durante todo el año.">Around Lake Maracaibo, the warm tropical climate, fertile lowland soils, and consistent rainfall create excellent natural conditions for cultivating high-quality bananas with strong yields year-round.</p>
+<div class="flex flex-col gap-4 border-t border-[#E5E7EB] pt-6">
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="PRODUCTION POINTS" data-es="PUNTOS DE PRODUCCIÓN">PRODUCTION POINTS</span>
+<a class="font-body-md text-body-md text-[#1E3A8C] font-medium underline decoration-[#1E3A8C]/30 hover:decoration-[#1E3A8C] underline-offset-4 transition-colors inline-flex items-center gap-1" href="https://laperla.com.ve" rel="noopener" target="_blank">La Perla<span class="material-symbols-outlined text-[14px] align-middle">north_east</span></a>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="COMPANY-OPERATED LAND" data-es="TIERRA OPERADA POR LA EMPRESA">COMPANY-OPERATED LAND</span>
+<span class="font-body-md text-body-md">5,000 ha</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="PARTNER FINCAS" data-es="FINCAS ALIADAS">PARTNER FINCAS</span>
+<span class="font-body-md text-body-md" data-en="No — direct production only" data-es="No — solo producción directa">No — direct production only</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="KEY PRODUCTS" data-es="PRODUCTOS PRINCIPALES">KEY PRODUCTS</span>
+<span class="font-body-md text-body-md" data-en="Banana" data-es="Banano">Banana</span>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full h-[1px] bg-[#E5E7EB] mb-section-gap"></div>
+<!-- Block 4: Colombia -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center mb-section-gap">
+<div class="md:col-span-5 md:pr-8 order-2 md:order-1">
+<span class="font-label-caps text-label-caps text-outline mb-4 block" data-en="SOUTH AMERICA" data-es="SUDAMÉRICA">SOUTH AMERICA</span>
+<h3 class="font-headline-lg text-headline-lg text-[#1E3A8C] mb-6">Colombia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8" data-en="In Colombia we operate exclusively through a vetted partner network. Two trusted partner fincas extend our reach into one of Latin America's most established banana-producing regions, supplying fruit that meets the same Agrood Fresh quality standards applied at our directly operated origins." data-es="En Colombia operamos exclusivamente a través de una red de aliados verificados. Dos fincas aliadas de confianza amplían nuestro alcance en una de las regiones bananeras más consolidadas de América Latina, suministrando fruta que cumple los mismos estándares de calidad de Agrood Fresh aplicados en nuestros orígenes operados directamente.">In Colombia we operate exclusively through a vetted partner network. Two trusted partner fincas extend our reach into one of Latin America's most established banana-producing regions, supplying fruit that meets the same Agrood Fresh quality standards applied at our directly operated origins.</p>
+<div class="flex flex-col gap-4 border-t border-[#E5E7EB] pt-6">
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="PRODUCTION POINTS" data-es="PUNTOS DE PRODUCCIÓN">PRODUCTION POINTS</span>
+<span class="font-body-md text-body-md" data-en="None — partner network only" data-es="Ninguno — solo red de aliados">None — partner network only</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="PARTNER FINCAS" data-es="FINCAS ALIADAS">PARTNER FINCAS</span>
+<span class="font-body-md text-body-md text-[#1E3A8C] font-medium" data-en="2 partner fincas" data-es="2 fincas aliadas">2 partner fincas</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-outline block mb-1" data-en="KEY PRODUCTS" data-es="PRODUCTOS PRINCIPALES">KEY PRODUCTS</span>
+<span class="font-body-md text-body-md" data-en="Banana" data-es="Banano">Banana</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 order-1 md:order-2 mb-8 md:mb-0">
+<img alt="Colombia partner banana finca" class="w-full h-[500px] object-cover border border-[#E5E7EB]" src="foto%20colombia.JPG"/>
+</div>
+</div>
+</section>
+<!-- WHY THIS MATTERS -->
+<section class="bg-[#1E3A8C] py-32 text-[#FCFAF5]">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-24">
+<h2 class="font-headline-lg text-headline-lg mb-4" data-en="Why This Matters" data-es="Por qué importa">Why This Matters</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="md:px-8 text-center"><span class="material-symbols-outlined text-4xl mb-4 block text-[#FCFAF5]">verified_user</span>
+<h3 class="font-headline-md text-headline-md mb-6" data-en="Quality Control" data-es="Control de Calidad">Quality Control</h3>
+<p class="font-body-md text-body-md text-[#FCFAF5]/80" data-en="Absolute oversight of agricultural practices ensures our strict standards are met at every single production point." data-es="Supervisión absoluta de las prácticas agrícolas que garantiza que nuestros estrictos estándares se cumplan en cada punto de producción.">Absolute oversight of agricultural practices ensures our strict standards are met at every single production point.</p>
+</div>
+<div class="md:px-8 text-center"><span class="material-symbols-outlined text-4xl mb-4 block text-[#FCFAF5]">public</span>
+<h3 class="font-headline-md text-headline-md mb-6" data-en="Geographic Resilience" data-es="Resiliencia Geográfica">Geographic Resilience</h3>
+<p class="font-body-md text-body-md text-[#FCFAF5]/80" data-en="Operating across four distinct micro-climates mitigates weather-related risks and regional supply disruptions." data-es="Operar en cuatro microclimas distintos mitiga los riesgos climáticos y las interrupciones regionales de suministro.">Operating across four distinct micro-climates mitigates weather-related risks and regional supply disruptions.</p>
+</div>
+<div class="md:px-8 text-center"><span class="material-symbols-outlined text-4xl mb-4 block text-[#FCFAF5]">calendar_today</span>
+<h3 class="font-headline-md text-headline-md mb-6" data-en="Year-round Supply" data-es="Suministro Todo el Año">Year-round Supply</h3>
+<p class="font-body-md text-body-md text-[#FCFAF5]/80" data-en="Our diverse origins allow for continuous harvest cycles, ensuring consistent availability for global markets." data-es="Nuestros orígenes diversos permiten ciclos de cosecha continuos, asegurando disponibilidad constante para los mercados globales.">Our diverse origins allow for continuous harvest cycles, ensuring consistent availability for global markets.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA STRIP -->
+<section class="bg-[#FCFAF5] py-32 text-center">
+<div class="max-w-xl mx-auto px-gutter">
+<h2 class="font-headline-md text-headline-md text-[#1E3A8C] mb-12" data-en="Discover our product range or contact our team for supply inquiries." data-es="Conozca nuestra gama de productos o contacte a nuestro equipo para consultas de suministro.">Discover our product range or contact our team for supply inquiries.</h2>
+<div class="flex flex-col sm:flex-row gap-6 justify-center flex-wrap">
+<a href="portfolio.html" class="bg-[#E64A19] text-white px-8 py-4 font-label-caps text-label-caps uppercase hover:bg-[#D84315] transition-colors inline-block" data-en="See Our Portfolio →" data-es="Ver Nuestro Portafolio →">See Our Portfolio →</a>
+<a href="mailto:notify@agrood.com?subject=Inquiry%20-%20Agrood%20Fresh" class="border border-[#1E3A8C] text-[#1E3A8C] px-8 py-4 font-label-caps text-label-caps uppercase hover:bg-[#1E3A8C]/5 transition-colors inline-block" data-en="Inquire Now →" data-es="Consultar Ahora →">Inquire Now →</a>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-5 mt-8 text-[#1E3A8C]/80 text-sm">
+<a href="https://wa.me/50683689829" target="_blank" rel="noopener" class="hover:text-[#1E3A8C] transition-colors inline-flex items-center gap-2">
+<svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
++506 8368-9829
+</a>
+<span class="text-[#1E3A8C]/30">·</span>
+<a href="tel:+50640019600" class="hover:text-[#1E3A8C] transition-colors inline-flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-size:18px">call</span>
++506 4001-9600
+</a>
+<span class="text-[#1E3A8C]/30">·</span>
+<a href="mailto:notify@agrood.com" class="hover:text-[#1E3A8C] transition-colors inline-flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-size:18px">mail</span>
+notify@agrood.com
+</a>
+</div>
+<div class="mt-10">
+  <a href="portfolio.html" class="font-body-md text-[#1E3A8C]/75 underline underline-offset-4 hover:text-[#1E3A8C] transition-colors" data-en="Continue to Portfolio →" data-es="Continuar a Portafolio →">Continue to Portfolio →</a>
+</div>
+</div>
+</section>
+</main>
+<!-- ============ FOOTER ============ -->
+<footer class="w-full bg-[#FCFAF5] border-t border-outline-variant/30 py-8">
+  <div class="max-w-[1440px] mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-4">
+    <a href="index.html" class="flex items-center"><img alt="Agrood Fresh Company logo" src="agrood-logo.png" class="h-14 w-auto object-contain"/></a>
+    <p class="font-body-md text-primary-container text-sm opacity-80">© 2026 Agrood Fresh Company S.R.L.</p>
+    <p class="font-label-caps text-[11px] text-on-surface-variant uppercase tracking-widest">Costa Rica · Guatemala · Venezuela · Colombia</p>
+  </div>
+</footer>
+<!-- ============ i18n TOGGLE ============ -->
+<script>
+(function() {
+  var KEY = 'agrood_lang';
+  function apply(lang) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en]').forEach(function(el) {
+      var txt = el.getAttribute('data-' + lang);
+      if (txt !== null) el.innerHTML = txt;
+    });
+    document.querySelectorAll('[data-en-alt]').forEach(function(el) {
+      var v = el.getAttribute('data-' + lang + '-alt');
+      if (v !== null) el.setAttribute('alt', v);
+    });
+    document.querySelectorAll('[data-lang-btn]').forEach(function(btn) {
+      btn.classList.toggle('lang-active', btn.getAttribute('data-lang-btn') === lang);
+    });
+  }
+  window.setAgroodLang = function(lang) {
+    try { localStorage.setItem(KEY, lang); } catch(e) {}
+    apply(lang);
+  };
+  var stored = 'en';
+  try { stored = localStorage.getItem(KEY) || 'en'; } catch(e) {}
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() { apply(stored); });
+  } else {
+    apply(stored);
+  }
+})();
+</script>
+</body></html>

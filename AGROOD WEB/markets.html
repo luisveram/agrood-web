@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Markets — Agrood Fresh Company</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#002371",
+          "primary-container": "#1e3a8c",
+          "on-primary": "#ffffff",
+          "on-primary-container": "#91a9ff",
+          "secondary": "#725c00",
+          "secondary-container": "#fed74e",
+          "on-secondary-container": "#735d00",
+          "tertiary": "#113028",
+          "tertiary-container": "#28463e",
+          "on-tertiary-container": "#93b3a8",
+          "surface": "#fbf9f4",
+          "surface-bright": "#fbf9f4",
+          "surface-container-lowest": "#ffffff",
+          "surface-container-low": "#f5f3ee",
+          "surface-container": "#f0eee9",
+          "surface-container-high": "#eae8e3",
+          "surface-container-highest": "#e4e2de",
+          "on-surface": "#1b1c19",
+          "on-surface-variant": "#444651",
+          "outline": "#757683",
+          "outline-variant": "#c5c5d3",
+          "background": "#fbf9f4",
+          "on-background": "#1b1c19",
+          "coral": "#E8502F",
+          "coral-deep": "#c43d20"
+        },
+        borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        spacing: { "gutter": "32px", "container-max": "1280px", "section-gap": "120px", "margin": "64px", "unit": "4px" },
+        fontFamily: {
+          "label-caps": ["Work Sans"],
+          "headline-md": ["Noto Serif"],
+          "headline-lg": ["Noto Serif"],
+          "headline-xl": ["Noto Serif"],
+          "body-md": ["Work Sans"],
+          "body-lg": ["Work Sans"]
+        },
+        fontSize: {
+          "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "500" }],
+          "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "500" }],
+          "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "400" }],
+          "headline-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+          "headline-2xl": ["64px", { "lineHeight": "1.05", "letterSpacing": "-0.025em", "fontWeight": "400" }],
+          "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+          "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body { font-family: 'Work Sans', system-ui, sans-serif; }
+  .glass-card {
+    background: rgba(251, 249, 244, 0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+  .stat-divider {
+    width: 1px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.18);
+  }
+  /* Globe container */
+  #globe-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+  #globe-bg canvas { display: block !important; }
+  /* Pulsing scroll hint */
+  @keyframes scrollPulse {
+    0%, 100% { transform: scaleY(1); opacity: 0.4; }
+    50% { transform: scaleY(0.5); opacity: 1; }
+  }
+  .scroll-line {
+    width: 1px; height: 28px;
+    background: rgba(255,255,255,0.5);
+    transform-origin: top;
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  [data-lang-btn] { transition: color 0.2s, font-weight 0.2s; cursor: pointer; }
+  [data-lang-btn].lang-active { color: #fed74e; font-weight: 600; }
+</style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md antialiased relative">
+
+<!-- ============ HEADER ============ -->
+<header class="absolute top-0 inset-x-0 bg-transparent w-full z-50">
+  <div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 md:px-12 py-6 md:py-12">
+    <a class="flex items-center" href="index.html">
+      <img alt="Agrood Fresh logo" class="h-12 md:h-20 w-auto object-contain" src="agrood-fresh.png"/>
+    </a>
+    <button id="mobile-menu-toggle" type="button" aria-label="Open menu" class="md:hidden text-white p-2" onclick="document.getElementById('mobile-menu').style.display='flex';">
+      <span class="material-symbols-outlined" style="font-size:32px;">menu</span>
+    </button>
+    <nav class="hidden md:flex gap-8 items-center">
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="origins.html" data-en="ORIGINS" data-es="ORÍGENES">ORIGINS</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="portfolio.html" data-en="PORTFOLIO" data-es="PORTAFOLIO">PORTFOLIO</a>
+      <a class="border-b border-white pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white" href="markets.html" data-en="MARKETS" data-es="MERCADOS">MARKETS</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="impact.html" data-en="IMPACT" data-es="IMPACTO">IMPACT</a>
+    </nav>
+    <div class="hidden md:flex gap-4 items-center">
+      <div class="flex items-center gap-1 font-label-caps text-[11px] uppercase tracking-widest text-white/70">
+        <button type="button" data-lang-btn="en" onclick="setAgroodLang('en')" class="px-1 py-1 hover:text-white">EN</button>
+        <span class="text-white/30">/</span>
+        <button type="button" data-lang-btn="es" onclick="setAgroodLang('es')" class="px-1 py-1 hover:text-white">ES</button>
+      </div>
+      <a href="mailto:notify@agrood.com?subject=Inquiry%20-%20Agrood%20Fresh" class="px-6 py-3 text-white border font-label-caps text-label-caps uppercase hover:opacity-90 transition-opacity bg-primary-container border-primary-container" data-en="Inquire" data-es="Consultar">Inquire</a>
+    </div>
+  </div>
+</header>
+<!-- Mobile menu drawer -->
+<div id="mobile-menu" class="md:hidden fixed inset-0 bg-[#002371] z-[60] flex-col items-center justify-center gap-7 px-8" style="display:none;">
+  <button type="button" aria-label="Close menu" class="absolute top-6 right-6 text-white p-2" onclick="document.getElementById('mobile-menu').style.display='none';">
+    <span class="material-symbols-outlined" style="font-size:32px;">close</span>
+  </button>
+  <a href="origins.html" class="font-label-caps text-[14px] uppercase tracking-widest text-white" data-en="ORIGINS" data-es="ORÍGENES" onclick="document.getElementById('mobile-menu').style.display='none';">ORIGINS</a>
+  <a href="portfolio.html" class="font-label-caps text-[14px] uppercase tracking-widest text-white" data-en="PORTFOLIO" data-es="PORTAFOLIO" onclick="document.getElementById('mobile-menu').style.display='none';">PORTFOLIO</a>
+  <a href="markets.html" class="font-label-caps text-[14px] uppercase tracking-widest text-white" data-en="MARKETS" data-es="MERCADOS" onclick="document.getElementById('mobile-menu').style.display='none';">MARKETS</a>
+  <a href="impact.html" class="font-label-caps text-[14px] uppercase tracking-widest text-white" data-en="IMPACT" data-es="IMPACTO" onclick="document.getElementById('mobile-menu').style.display='none';">IMPACT</a>
+  <div class="flex items-center gap-2 mt-4 font-label-caps text-[12px] uppercase tracking-widest text-white/70">
+    <button type="button" data-lang-btn="en" onclick="setAgroodLang('en')" class="px-2 py-1 hover:text-white">EN</button>
+    <span class="text-white/30">/</span>
+    <button type="button" data-lang-btn="es" onclick="setAgroodLang('es')" class="px-2 py-1 hover:text-white">ES</button>
+  </div>
+  <a href="mailto:notify@agrood.com?subject=Inquiry%20-%20Agrood%20Fresh" class="mt-2 px-8 py-3 text-white border border-white/40 font-label-caps text-[12px] uppercase tracking-widest hover:opacity-90 transition-opacity bg-[#1E3A8C]" data-en="Inquire" data-es="Consultar" onclick="document.getElementById('mobile-menu').style.display='none';">Inquire</a>
+</div>
+
+<!-- ============ HERO: Globe section ============ -->
+<main class="flex-grow flex flex-col pt-0">
+<section class="relative h-screen min-h-[600px] md:min-h-[760px] w-full overflow-hidden bg-[#001432]">
+  <!-- Globe canvas -->
+  <div id="globe-bg"></div>
+
+  <!-- Vignette overlay for readability -->
+  <div class="absolute inset-0 z-10 pointer-events-none"
+       style="background:
+         radial-gradient(ellipse at center, rgba(0,20,50,0) 0%, rgba(0,20,50,0.35) 60%, rgba(0,20,50,0.85) 100%),
+         linear-gradient(180deg, rgba(0,20,50,0.7) 0%, rgba(0,20,50,0.0) 22%, rgba(0,20,50,0.0) 78%, rgba(0,20,50,0.85) 100%);"></div>
+
+  <!-- Hero content -->
+  <div class="relative z-20 h-full max-w-[1440px] mx-auto px-6 md:px-12 flex flex-col justify-center">
+    <div class="max-w-3xl">
+      <div class="flex items-center gap-3 mb-6">
+        <span class="w-8 h-px bg-secondary-container"></span>
+        <span class="font-label-caps text-label-caps text-secondary-container uppercase tracking-widest" data-en="Our Reach" data-es="Nuestro Alcance">Our Reach</span>
+      </div>
+      <h1 class="font-headline-xl md:text-headline-2xl text-white mb-6 drop-shadow-md" data-en='Four origins.<br><em class="text-secondary-container font-normal not-italic" style="font-style: italic; font-weight: 400;">Three continents. 15+ markets.</em>' data-es='Cuatro orígenes.<br><em class="text-secondary-container font-normal not-italic" style="font-style: italic; font-weight: 400;">Tres continentes. 15+ mercados.</em>'>
+        Four origins.<br>
+        <em class="text-secondary-container font-normal not-italic" style="font-style: italic; font-weight: 400;">Three continents. 15+ markets.</em>
+      </h1>
+      <p class="font-body-lg text-body-lg text-white/85 max-w-xl border-l-2 border-secondary-container pl-6 mb-10" data-en="Cavendish bananas and MD2 pineapples shipped from Costa Rica, Guatemala, Venezuela, and Colombia to wholesale buyers across Europe, North Africa, and the Middle East — with the United States in development." data-es="Banano Cavendish y piña MD2 despachados desde Costa Rica, Guatemala, Venezuela y Colombia a compradores mayoristas en Europa, África del Norte y Medio Oriente — con Estados Unidos en desarrollo.">
+        Cavendish bananas and MD2 pineapples shipped from Costa Rica, Guatemala, Venezuela, and Colombia
+        to wholesale buyers across Europe, North Africa, and the Middle East — with the United States in development.
+      </p>
+
+      <!-- Glass stat strip -->
+      <div class="glass-card inline-flex items-center gap-7 px-7 py-5 rounded-DEFAULT">
+        <div>
+          <div class="font-headline-lg text-headline-lg text-on-surface">4</div>
+          <div class="font-label-caps text-label-caps text-on-surface-variant uppercase mt-1" data-en="Origins" data-es="Orígenes">Origins</div>
+        </div>
+        <div class="w-px h-9 bg-outline-variant/60"></div>
+        <div>
+          <div class="font-headline-lg text-headline-lg text-on-surface">15+</div>
+          <div class="font-label-caps text-label-caps text-on-surface-variant uppercase mt-1" data-en="Active Markets" data-es="Mercados Activos">Active Markets</div>
+        </div>
+        <div class="w-px h-9 bg-outline-variant/60"></div>
+        <div>
+          <div class="font-headline-lg text-headline-lg text-on-surface">3</div>
+          <div class="font-label-caps text-label-caps text-on-surface-variant uppercase mt-1" data-en="Continents" data-es="Continentes">Continents</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-3">
+    <span class="font-label-caps text-[10px] text-white/55 uppercase tracking-[0.3em]" data-en="Scroll" data-es="Desliza">Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="bg-surface-container-low py-24">
+  <div class="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+    <!-- Intro -->
+    <div class="lg:col-span-5">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="w-8 h-px bg-primary"></span>
+        <span class="font-label-caps text-label-caps text-primary uppercase tracking-widest" data-en="Certifications" data-es="Certificaciones">Certifications</span>
+      </div>
+      <h2 class="font-headline-xl text-headline-xl text-on-surface mb-6 leading-tight" data-en="Certified for the markets that demand it." data-es="Certificados para los mercados que lo exigen.">
+        Certified for the markets that demand it.
+      </h2>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-md" data-en="Rainforest Alliance, GLOBALG.A.P., and BASC — three independent certifications covering sustainability, food safety, and secure supply chains. Together they meet the requirements of every regulated market we ship to." data-es="Rainforest Alliance, GLOBALG.A.P. y BASC — tres certificaciones independientes que cubren sostenibilidad, inocuidad alimentaria y cadenas de suministro seguras. En conjunto cumplen los requisitos de todos los mercados regulados a los que despachamos.">
+        Rainforest Alliance, GLOBALG.A.P., and BASC — three independent certifications covering
+        sustainability, food safety, and secure supply chains. Together they meet the requirements
+        of every regulated market we ship to.
+      </p>
+    </div>
+
+    <!-- Cert cards -->
+    <div class="lg:col-span-7 flex flex-col gap-6">
+      <div class="bg-surface-container-lowest border border-outline-variant/60 p-8 transition-colors hover:border-secondary-container">
+        <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+          <h3 class="font-headline-md text-headline-md text-primary">Rainforest Alliance</h3>
+          <span class="font-label-caps text-label-caps text-secondary-container uppercase tracking-widest px-3 py-1.5 border border-secondary-container" data-en="Active" data-es="Activa">Active</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant" data-en="Independent verification of sustainable farming practices — biodiversity protection, soil and water management, and fair labor across our operations." data-es="Verificación independiente de prácticas agrícolas sostenibles — protección de la biodiversidad, manejo de suelos y agua, y prácticas laborales justas en nuestras operaciones.">
+          Independent verification of sustainable farming practices — biodiversity protection,
+          soil and water management, and fair labor across our operations.
+        </p>
+      </div>
+      <div class="bg-surface-container-lowest border border-outline-variant/60 p-8 transition-colors hover:border-secondary-container">
+        <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+          <h3 class="font-headline-md text-headline-md text-primary">GLOBALG.A.P.</h3>
+          <span class="font-label-caps text-label-caps text-secondary-container uppercase tracking-widest px-3 py-1.5 border border-secondary-container" data-en="Active" data-es="Activa">Active</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant" data-en="The global benchmark for Good Agricultural Practices — food safety, traceability, and worker welfare from field to packing house." data-es="El estándar global de Buenas Prácticas Agrícolas — inocuidad alimentaria, trazabilidad y bienestar del trabajador desde el campo hasta la empacadora.">
+          The global benchmark for Good Agricultural Practices — food safety, traceability,
+          and worker welfare from field to packing house.
+        </p>
+      </div>
+      <div class="bg-surface-container-lowest border border-outline-variant/60 p-8 transition-colors hover:border-secondary-container">
+        <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+          <h3 class="font-headline-md text-headline-md text-primary">BASC</h3>
+          <span class="font-label-caps text-label-caps text-secondary-container uppercase tracking-widest px-3 py-1.5 border border-secondary-container" data-en="Active 2026" data-es="Activa 2026">Active 2026</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant" data-en="Business Alliance for Secure Commerce — secure supply chain certification that protects shipments against illicit interference from origin to destination port." data-es="Business Alliance for Secure Commerce — certificación de cadena de suministro segura que protege los embarques contra interferencias ilícitas desde el origen hasta el puerto de destino.">
+          Business Alliance for Secure Commerce — secure supply chain certification that protects
+          shipments against illicit interference from origin to destination port.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="relative bg-primary text-white py-24 overflow-hidden">
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-16 h-0.5 bg-secondary-container"></div>
+  <div class="max-w-[1440px] mx-auto px-6 md:px-12 text-center">
+    <span class="font-label-caps text-label-caps text-secondary-container uppercase tracking-widest mb-5 block" data-en="Don't see your market?" data-es="¿No ve su mercado?">Don't see your market?</span>
+    <h2 class="font-headline-xl text-headline-xl text-white max-w-3xl mx-auto mb-6 leading-tight" data-en="We ship globally." data-es="Despachamos a todo el mundo.">
+      We ship globally.
+    </h2>
+    <p class="font-body-lg text-body-lg text-white/80 max-w-xl mx-auto mb-10" data-en="Send us your spec. We'll come back with availability and the right brand." data-es="Envíenos su especificación. Le responderemos con disponibilidad y la marca adecuada.">
+      Send us your spec. We'll come back with availability and the right brand.
+    </p>
+    <div class="flex flex-wrap items-center justify-center gap-4">
+      <a class="bg-coral hover:bg-coral-deep text-white px-9 py-4 font-label-caps text-label-caps uppercase tracking-widest transition-colors" href="mailto:notify@agrood.com?subject=Quote%20Request%20-%20Agrood%20Fresh&body=Hello%20Agrood%20Fresh%20team%2C%0A%0AI'd%20like%20to%20request%20a%20quote%20for%3A%0A%0A-%20Product%20(banana%2Fpineapple)%3A%0A-%20Brand%20preference%3A%0A-%20Calibre%2Fpresentation%3A%0A-%20Volume%2Fcontainers%20per%20month%3A%0A-%20Destination%20port%2Fcountry%3A%0A-%20Target%20start%20date%3A%0A%0AContact%20info%3A%0A-%20Company%3A%0A-%20Name%3A%0A-%20Phone%3A%0A%0AThank%20you." data-en="Request a Quote" data-es="Solicitar Cotización">Request a Quote</a>
+      <a class="border border-white/40 hover:border-white text-white px-9 py-4 font-label-caps text-label-caps uppercase tracking-widest transition-colors inline-flex items-center gap-2" href="https://wa.me/50683689829" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        <span data-en="WhatsApp +506 8368-9829" data-es="WhatsApp +506 8368-9829">WhatsApp +506 8368-9829</span>
+      </a>
+      <a class="border border-white/40 hover:border-white text-white px-9 py-4 font-label-caps text-label-caps uppercase tracking-widest transition-colors inline-flex items-center gap-2" href="tel:+50640019600">
+        <span class="material-symbols-outlined" style="font-size:18px">call</span>
+        <span data-en="Call +506 4001-9600" data-es="Llamar +506 4001-9600">Call +506 4001-9600</span>
+      </a>
+    </div>
+    <div class="mt-10">
+      <a href="impact.html" class="font-body-md text-white/70 underline underline-offset-4 hover:text-white transition-colors" data-en="Continue to Impact →" data-es="Continuar a Impacto →">Continue to Impact →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="w-full bg-[#FCFAF5] border-t border-outline-variant/30 py-8">
+  <div class="max-w-[1440px] mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-4">
+    <a href="index.html" class="flex items-center"><img alt="Agrood Fresh Company logo" src="agrood-logo.png" class="h-14 w-auto object-contain"/></a>
+    <p class="font-body-md text-primary-container text-sm opacity-80">© 2026 Agrood Fresh Company S.R.L.</p>
+    <p class="font-label-caps text-[11px] text-on-surface-variant uppercase tracking-widest">Costa Rica · Guatemala · Venezuela · Colombia</p>
+  </div>
+</footer>
+
+<!-- ============ GLOBE.GL ============ -->
+<script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+<script src="https://unpkg.com/globe.gl@2.32.6/dist/globe.gl.min.js"></script>
+<script>
+  // Origins (real lat/lng for capital / production hub)
+  const origins = [
+    { name: 'Costa Rica', lat:  9.9281, lng: -84.0907 },
+    { name: 'Guatemala',  lat: 14.6349, lng: -90.5069 },
+    { name: 'Venezuela',  lat: 10.4806, lng: -66.9036 },
+    { name: 'Colombia',   lat:  7.8939, lng: -76.6413 }
+  ];
+
+  // Destinations — port cities for accuracy on the globe
+  const destinations = [
+    // Europe (5)
+    { name: 'Portugal',     lat: 38.7223, lng:  -9.1393, region: 'Europe' },        // Lisbon
+    { name: 'Netherlands',  lat: 51.9244, lng:   4.4777, region: 'Europe' },        // Rotterdam
+    { name: 'Spain',        lat: 36.7213, lng:  -4.4214, region: 'Europe' },        // Algeciras
+    { name: 'Belgium',      lat: 51.2194, lng:   4.4025, region: 'Europe' },        // Antwerp
+    { name: 'France',       lat: 43.2965, lng:   5.3698, region: 'Europe' },        // Marseille
+    // Middle East / North Africa (4)
+    { name: 'Morocco',      lat: 33.6062, lng:  -7.6325, region: 'MENA' },          // Casablanca
+    { name: 'Algeria',      lat: 36.7538, lng:   3.0588, region: 'MENA' },          // Algiers
+    { name: 'Egypt',        lat: 31.2001, lng:  29.9187, region: 'MENA' },          // Alexandria
+    { name: 'Turkey',       lat: 36.8121, lng:  34.6415, region: 'MENA' },          // Mersin
+    // Americas (1)
+    { name: 'USA',          lat: 25.7617, lng: -80.1918, region: 'Americas' }       // Miami
+  ];
+
+  // Continent → arc + pin color
+  const colorByRegion = {
+    Europe:   { arc: ['rgba(232,80,47,0.85)',  'rgba(232,80,47,0.05)'],  pin: '#E8502F' },  // coral
+    MENA:     { arc: ['rgba(254,215,78,0.85)', 'rgba(254,215,78,0.05)'], pin: '#fed74e' },  // gold
+    Americas: { arc: ['rgba(182,196,255,0.9)', 'rgba(182,196,255,0.08)'], pin: '#b6c4ff' }  // cool blue
+  };
+
+  // Build arcs: each origin → each destination, colored by destination continent
+  const arcs = [];
+  origins.forEach(o => {
+    destinations.forEach(d => {
+      arcs.push({
+        startLat: o.lat, startLng: o.lng,
+        endLat:   d.lat, endLng:   d.lng,
+        color: colorByRegion[d.region].arc
+      });
+    });
+  });
+
+  // Pin points: origins gold, destinations colored by continent
+  const points = [
+    ...origins.map(o => ({ ...o, color: '#fed74e', size: 0.55, kind: 'origin' })),
+    ...destinations.map(d => ({
+      ...d,
+      color: colorByRegion[d.region].pin,
+      size: 0.4,
+      kind: 'destination'
+    }))
+  ];
+
+  // Initialize globe
+  const globeEl = document.getElementById('globe-bg');
+  const globe = Globe()(globeEl)
+    .backgroundColor('rgba(0,0,0,0)')
+    .globeImageUrl('https://unpkg.com/three-globe/example/img/earth-night.jpg')
+    .showAtmosphere(true)
+    .atmosphereColor('#1e3a8c')
+    .atmosphereAltitude(0.2)
+    .pointsData(points)
+    .pointAltitude(0.012)
+    .pointColor('color')
+    .pointRadius('size')
+    .pointLabel(d => {
+      var lang = 'en';
+      try { lang = localStorage.getItem('agrood_lang') || 'en'; } catch(e) {}
+      var labelMap = {
+        en: { origin: 'Origin', market: 'Market' },
+        es: { origin: 'Origen', market: 'Mercado' }
+      };
+      var nameMap = {
+        es: {
+          'Costa Rica': 'Costa Rica', 'Guatemala': 'Guatemala', 'Venezuela': 'Venezuela', 'Colombia': 'Colombia',
+          'Portugal': 'Portugal', 'Netherlands': 'Países Bajos', 'Spain': 'España',
+          'Belgium': 'Bélgica', 'France': 'Francia', 'Morocco': 'Marruecos',
+          'Algeria': 'Argelia', 'Egypt': 'Egipto', 'Turkey': 'Turquía', 'USA': 'EE.UU.'
+        }
+      };
+      var l = labelMap[lang] || labelMap.en;
+      var name = (lang === 'es' && nameMap.es[d.name]) ? nameMap.es[d.name] : d.name;
+      var kind = d.kind === 'origin' ? l.origin : l.market;
+      return '<div style="background:#001432;color:#fff;padding:8px 12px;border:1px solid rgba(254,215,78,0.4);font-family:\'Work Sans\',sans-serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;"><strong style="color:#fed74e;">' + kind + '</strong> · ' + name + '</div>';
+    })
+    .arcsData(arcs)
+    .arcColor('color')
+    .arcAltitudeAutoScale(0.45)
+    .arcStroke(0.4)
+    .arcDashLength(0.35)
+    .arcDashGap(0.6)
+    .arcDashAnimateTime(3500)
+    .arcsTransitionDuration(1500);
+
+  // Auto-rotate slowly
+  globe.controls().autoRotate = true;
+  globe.controls().autoRotateSpeed = 0.42;
+  globe.controls().enableZoom = false;
+  globe.controls().enablePan = false;
+
+  // Initial framing — show Atlantic with origins + Europe/MENA both visible
+  globe.pointOfView({ lat: 22, lng: -28, altitude: 2.2 }, 0);
+
+  // Resize handler
+  function sizeGlobe() {
+    const rect = globeEl.getBoundingClientRect();
+    globe.width(rect.width);
+    globe.height(rect.height);
+  }
+  sizeGlobe();
+  window.addEventListener('resize', sizeGlobe);
+</script>
+
+<script>
+(function() {
+  var KEY = 'agrood_lang';
+  function apply(lang) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en]').forEach(function(el) {
+      var txt = el.getAttribute('data-' + lang);
+      if (txt !== null) el.innerHTML = txt;
+    });
+    document.querySelectorAll('[data-en-alt]').forEach(function(el) {
+      var v = el.getAttribute('data-' + lang + '-alt');
+      if (v !== null) el.setAttribute('alt', v);
+    });
+    document.querySelectorAll('[data-lang-btn]').forEach(function(btn) {
+      btn.classList.toggle('lang-active', btn.getAttribute('data-lang-btn') === lang);
+    });
+    document.dispatchEvent(new CustomEvent('agrood:langchange', { detail: { lang: lang } }));
+  }
+  window.setAgroodLang = function(lang) {
+    try { localStorage.setItem(KEY, lang); } catch(e) {}
+    apply(lang);
+  };
+  var stored = 'en';
+  try { stored = localStorage.getItem(KEY) || 'en'; } catch(e) {}
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() { apply(stored); });
+  } else {
+    apply(stored);
+  }
+})();
+</script>
+
+</body>
+</html>

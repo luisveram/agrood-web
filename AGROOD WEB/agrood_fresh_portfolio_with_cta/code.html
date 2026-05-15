@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio - Agrood Fresh</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400..700;1,400..700&amp;family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#fed74e",
+                    "surface-container": "#f0eee9",
+                    "surface-tint": "#4059ac",
+                    "on-secondary-fixed-variant": "#564500",
+                    "surface-variant": "#e4e2de",
+                    "primary-fixed": "#dce1ff",
+                    "on-background": "#1b1c19",
+                    "on-tertiary-fixed-variant": "#2e4c44",
+                    "surface-dim": "#dbdad5",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "primary-container": "#1e3a8c",
+                    "inverse-surface": "#30312e",
+                    "on-secondary-fixed": "#231b00",
+                    "tertiary-fixed-dim": "#adcec2",
+                    "on-surface": "#1b1c19",
+                    "tertiary-container": "#28463e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#012019",
+                    "outline-variant": "#c5c5d3",
+                    "outline": "#757683",
+                    "on-primary-fixed": "#00164f",
+                    "tertiary": "#113028",
+                    "tertiary-fixed": "#c8eade",
+                    "surface": "#fbf9f4",
+                    "error": "#ba1a1a",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#eae8e3",
+                    "surface-container-highest": "#e4e2de",
+                    "on-tertiary-container": "#93b3a8",
+                    "background": "#fbf9f4",
+                    "on-secondary-container": "#735d00",
+                    "surface-container-low": "#f5f3ee",
+                    "on-surface-variant": "#444651",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#91a9ff",
+                    "secondary-fixed": "#ffe081",
+                    "secondary": "#725c00",
+                    "inverse-on-surface": "#f2f1ec",
+                    "secondary-fixed-dim": "#e9c33c",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#b6c4ff",
+                    "surface-bright": "#fbf9f4",
+                    "on-primary": "#ffffff",
+                    "primary": "#002371",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#264193"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "unit": "4px",
+                    "margin": "64px",
+                    "section-gap": "120px",
+                    "gutter": "32px"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Noto Serif"
+                    ],
+                    "label-caps": [
+                            "Work Sans"
+                    ],
+                    "headline-xl": [
+                            "Noto Serif"
+                    ],
+                    "headline-lg": [
+                            "Noto Serif"
+                    ],
+                    "body-lg": [
+                            "Work Sans"
+                    ],
+                    "body-md": [
+                            "Work Sans"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "letterSpacing": "0.15em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-xl": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .flip-card {
+            perspective: 1000px;
+        }
+        .flip-card-inner {
+            transition: transform 0.6s ease-out;
+            transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+        
+        .brand-card {
+            transition: all 0.3s ease;
+        }
+        .brand-card:hover {
+            transform: translateY(-4px);
+        }
+        .brand-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 12px;
+            border: 1px solid transparent;
+            transition: border-color 0.3s ease;
+            pointer-events: none;
+        }
+        .brand-card:hover::after {
+            border-color: #c8a02a;
+        }
+        
+        .filter-btn.active {
+            background-color: #1E3A8C;
+            color: white;
+        }
+    </style>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Flip logic
+            const cards = document.querySelectorAll('.flip-card');
+            cards.forEach(card => {
+                card.addEventListener('click', () => {
+                    // Close others
+                    cards.forEach(c => {
+                        if (c !== card) c.classList.remove('flipped');
+                    });
+                    card.classList.toggle('flipped');
+                });
+            });
+
+            // Filter logic
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const items = document.querySelectorAll('.grid-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const filter = btn.dataset.filter;
+                    
+                    items.forEach(item => {
+                        if (filter === 'all' || item.dataset.category === filter) {
+                            item.style.display = 'block';
+                            // Simple fade in
+                            item.animate([
+                                { opacity: 0 },
+                                { opacity: 1 }
+                            ], { duration: 300, fill: 'forwards' });
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+<!-- ============ HEADER ============ -->
+<header class="absolute top-0 inset-x-0 bg-transparent w-full z-50">
+  <div class="flex justify-between items-center max-w-[1440px] mx-auto px-12 py-12">
+    <a class="flex items-center" href="index.html">
+      <img alt="Agrood Fresh logo" class="h-12 w-auto object-contain" src="../agrood-fresh.png"/>
+      <span class="ml-3 font-headline-md text-headline-md text-white tracking-tight">Agrood Fresh</span>
+    </a>
+    <nav class="hidden md:flex gap-8 items-center">
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="origins.html">ORIGINS</a>
+      <a class="border-b border-white pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white" href="portfolio.html">PORTFOLIO</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="markets.html">MARKETS</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="impact.html">IMPACT</a>
+    </nav>
+    <div class="hidden md:flex gap-4 items-center">
+      <a href="mailto:notify@agrood.com?subject=Portal%20Access%20Request" class="px-6 py-3 border font-label-caps text-label-caps uppercase hover:bg-white/10 transition-colors border-white text-white">Portal</a>
+      <a href="mailto:notify@agrood.com?subject=Inquiry%20-%20Agrood%20Fresh" class="px-6 py-3 text-white border font-label-caps text-label-caps uppercase hover:opacity-90 transition-opacity bg-primary-container border-primary-container">Inquire</a>
+    </div>
+  </div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full h-[520px] bg-surface flex items-center justify-center overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="Close up of a worker's hands carefully holding a vibrant green bunch of premium Cavendish bananas in a brightly lit, industrial packing house with cartons in the background" class="w-full h-full object-cover object-center" data-alt="high-quality close-up of a worker's hands holding a labeled bunch of green bananas at a packing house, cinematic warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkHbTU7kPENK0Pu6ARc6gojuoa4wLZcDk--ZT_U8sbUR-bhwISztsGeKHR98yVDJeljmeraBH4sVamfjhKLtKDN7QLezcOMkQ_64Fh2ybBI3yLKVirhcjcTCFB0qQF3WNoDUtY9JDSSnGrNQ7ewrpeFuawxqnICQ9t2UWZ3FdKV0YwAjjouZ4Mdi-GgHVlPoOdARBbxo8xcoUaojlbg5YdrvvJiiwTjrNTefCSpJh3SQbF5HP_4UokViK_7HtAT7QJ-RKk_DLDOX4"/>
+</div>
+<!-- Navy Gradient Overlay -->
+<div class="absolute inset-0 z-10 bg-gradient-to-t from-[#13355c]/90 via-[#13355c]/60 to-[#13355c]/30"></div>
+<!-- Content -->
+<div class="relative z-20 flex flex-col items-center justify-center text-center px-4 md:px-8 mt-[-20px]">
+<span class="text-[#c8a02a] font-label-caps text-[14px] uppercase tracking-[0.22em] mb-6 font-semibold">
+                    OUR PORTFOLIO
+                </span>
+<h1 class="font-serif text-white text-4xl md:text-[64px] leading-tight mb-6 max-w-4xl font-medium" style="font-family: 'Playfair Display', serif;">
+                    Seven brands. One source.
+                </h1>
+<p class="font-body-lg text-body-lg text-white/90 max-w-[620px] leading-relaxed">
+                    Cavendish bananas and MD2 pineapples — packed under seven labels, shipped to buyers across Europe, Africa, the Middle East, and the Americas.
+                </p>
+</div>
+</section>
+<!-- Brand Portfolio Section -->
+<section class="w-full bg-white py-[100px] px-8">
+<div class="max-w-[1280px] mx-auto">
+<!-- Header -->
+<div class="flex flex-col items-center text-center mb-8">
+<span class="text-[#ff7f50] font-label-caps text-[12px] uppercase tracking-[0.15em] mb-4 font-semibold">
+                        BRAND PORTFOLIO
+                    </span>
+<h2 class="font-serif text-[#1E3A8C] text-[32px] md:text-[40px] leading-[1.2] mb-4">
+                        Pick a brand. Flip the card.
+                    </h2>
+<p class="font-body-md text-[#757683] max-w-[540px]">
+                        Seven labels, two crops, one global supply chain.
+                    </p>
+</div>
+<!-- Filters -->
+<div class="flex justify-center space-x-4 mb-12">
+<button class="filter-btn active font-label-caps text-[12px] tracking-wider px-6 py-2 rounded-full bg-[#f5f3ee] text-[#1E3A8C] transition-colors" data-filter="all">
+                        ALL 7
+                    </button>
+<button class="filter-btn font-label-caps text-[12px] tracking-wider px-6 py-2 rounded-full bg-[#f5f3ee] text-[#1E3A8C] transition-colors" data-filter="banana">
+                        BANANA 5
+                    </button>
+<button class="filter-btn font-label-caps text-[12px] tracking-wider px-6 py-2 rounded-full bg-[#f5f3ee] text-[#1E3A8C] transition-colors" data-filter="pineapple">
+                        PINEAPPLE 2
+                    </button>
+</div>
+<!-- Grid -->
+<div class="gap-6 flex flex-wrap justify-center">
+<!-- Row 1 -->
+<div class="grid-item flip-card brand-card cursor-pointer w-full aspect-[3/4] rounded-xl shadow-sm relative group sm:w-[calc(50%-12px)] md:w-[calc(25%-18px)]" data-category="banana">
+<div class="flip-card-inner w-full h-full relative rounded-xl shadow-sm">
+<!-- Front -->
+<div class="flip-card-front absolute w-full h-full bg-[#f4c430] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="LÍDER logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujFl42qctOCjx6mhNm6zq_-HDGmBoNYPnSbKWDLzb2mf3iIKvmK6B4_yDhWaBDTO7ubD65T20mpE3C41vP88fMDBb8oH-FgrU60SjC8rwtzlECtczUQpcjY1MMZVTWQ_N3FOKyjj-AEoMyfdPEW-0dPA9bIiMPfjRtwx22wWONHHFlwxye_I6Ugi308F5yDFEFEWANLDGRwCk1djDJHy8gr_yqhs8BBDJFLVHcP376zGuuH2_tf7WMXNChEYLliD6WTjLfcV5QsGQ"/></div>
+<h3 class="text-white font-serif text-lg tracking-wider uppercase mt-auto hidden">LÍDER</h3>
+</div>
+<!-- Back -->
+<div class="flip-card-back absolute w-full h-full bg-[#f4c430] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="LÍDER logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujFl42qctOCjx6mhNm6zq_-HDGmBoNYPnSbKWDLzb2mf3iIKvmK6B4_yDhWaBDTO7ubD65T20mpE3C41vP88fMDBb8oH-FgrU60SjC8rwtzlECtczUQpcjY1MMZVTWQ_N3FOKyjj-AEoMyfdPEW-0dPA9bIiMPfjRtwx22wWONHHFlwxye_I6Ugi308F5yDFEFEWANLDGRwCk1djDJHy8gr_yqhs8BBDJFLVHcP376zGuuH2_tf7WMXNChEYLliD6WTjLfcV5QsGQ"/></div>
+<span class="text-white font-label-caps text-[10px] tracking-widest px-3 py-1 border border-white/30 rounded">BANANA</span>
+</div>
+</div>
+</div>
+<div class="grid-item flip-card brand-card cursor-pointer w-full aspect-[3/4] rounded-xl shadow-sm relative group sm:w-[calc(50%-12px)] md:w-[calc(25%-18px)]" data-category="banana">
+<div class="flip-card-inner w-full h-full relative rounded-xl shadow-sm">
+<div class="flip-card-front absolute w-full h-full bg-[#13355c] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="VIDABAN logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ug7IxMEuG_FBZQ4GIh8ul5nFBA2u3p6pIAZ2vKy77Yl2o1hMutOzNA5K18VYh2nVP9dHUTjZx3O_d3i5ZxrevJ_u8Qa_IBx8hwkEc_ZK05aY3qslv7TvmbNj3cYrwuynGlkTIB2fMo-KuRes8O7xEOK_bcRowqMcqe6f7mXzYfhNZDElG0mpA1nC00DrdZt11eXCMPdsVwbwbiESQNlnTzHOuRoKrqfUTSwFRglDHfR_pGAeBo2FRBPYCKiXyGFF9DkXidaWqgKrw"/></div>
+<h3 class="text-white font-serif text-lg tracking-wider uppercase mt-auto hidden">VIDABAN</h3>
+</div>
+<div class="flip-card-back absolute w-full h-full bg-[#13355c] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="VIDABAN logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ug7IxMEuG_FBZQ4GIh8ul5nFBA2u3p6pIAZ2vKy77Yl2o1hMutOzNA5K18VYh2nVP9dHUTjZx3O_d3i5ZxrevJ_u8Qa_IBx8hwkEc_ZK05aY3qslv7TvmbNj3cYrwuynGlkTIB2fMo-KuRes8O7xEOK_bcRowqMcqe6f7mXzYfhNZDElG0mpA1nC00DrdZt11eXCMPdsVwbwbiESQNlnTzHOuRoKrqfUTSwFRglDHfR_pGAeBo2FRBPYCKiXyGFF9DkXidaWqgKrw"/></div>
+<span class="text-white font-label-caps text-[10px] tracking-widest px-3 py-1 border border-white/30 rounded">BANANA</span>
+</div>
+</div>
+</div>
+<div class="grid-item flip-card brand-card cursor-pointer w-full aspect-[3/4] rounded-xl shadow-sm relative group sm:w-[calc(50%-12px)] md:w-[calc(25%-18px)]" data-category="pineapple">
+<div class="flip-card-inner w-full h-full relative rounded-xl shadow-sm">
+<div class="flip-card-front absolute w-full h-full rounded-xl flex flex-col items-center justify-center p-6 text-center bg-[#faf6ee]">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="DEL SOL SWEET PINEAPPLE logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugQGnY6FoNuZoSeIKl5HBNckKnsuSLxcsSdf93yaT4OfSbYK5IHaoo4VBD7qwgGUwKeqYotjPPKjea9JbwbSILFjdkB04qXO8qBWFpJwmo6iBjIbW2Fki4Re3qLuhaOVTjWGIJwPhNp4Vpm2oe60THcziHRKMilfJmpgNeQ4nO0einaZ6dpyD4mRqNzfeVj3MkaGMrxuulQ8SO_28ZlGVaFAEkD_jGGY-n98Je6cmAOzAEXaUl7Rf9SzGxQYTACjLmrNYVNQgpGFQ"/></div>
+<h3 class="text-white font-serif text-sm tracking-wider uppercase mt-auto leading-snug hidden">DEL SOL SWEET<br/>PINEAPPLE</h3>
+</div>
+<div class="flip-card-back absolute w-full h-full rounded-xl flex flex-col items-center justify-center p-6 text-center bg-[#faf6ee]">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="DEL SOL SWEET PINEAPPLE logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugQGnY6FoNuZoSeIKl5HBNckKnsuSLxcsSdf93yaT4OfSbYK5IHaoo4VBD7qwgGUwKeqYotjPPKjea9JbwbSILFjdkB04qXO8qBWFpJwmo6iBjIbW2Fki4Re3qLuhaOVTjWGIJwPhNp4Vpm2oe60THcziHRKMilfJmpgNeQ4nO0einaZ6dpyD4mRqNzfeVj3MkaGMrxuulQ8SO_28ZlGVaFAEkD_jGGY-n98Je6cmAOzAEXaUl7Rf9SzGxQYTACjLmrNYVNQgpGFQ"/></div>
+<span class="text-[#13355c] font-label-caps text-[10px] tracking-widest px-3 py-1 border border-[#13355c]/30 rounded">PINEAPPLE</span>
+</div>
+</div>
+</div>
+<div class="grid-item flip-card brand-card cursor-pointer w-full aspect-[3/4] rounded-xl shadow-sm relative group sm:w-[calc(50%-12px)] md:w-[calc(25%-18px)]" data-category="banana">
+<div class="flip-card-inner w-full h-full relative rounded-xl shadow-sm">
+<div class="flip-card-front absolute w-full h-full bg-[#f4c430] rounded-xl flex flex-col items-center justify-center p-6 text-center">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="CENTRAL BANANAS logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujuKBcJf6qC3tsE55R4NsqLCmxha-NIulOmI3LWs48kJPvqoEj1WWMVbLAkwD2osv61sXZgt9QJBxmQ5oeGB43TstyyOwKAvMLlilX1jb43o9YsAwSZ3D3MA17Z3amOVFYnwmSGUYiuoD2tmjCBiA46HU5uvUseHZn2Ix6W49liX3z85SoHJR3_KxB02ROKOLTZoW1pL11LHmc85umYTE8slMLfn0ySgb6A42WIHGzqz11akGSRT1bAeTFMY7GEFH4efrEoNav11g"/></div>
+<h3 class="text-white font-serif text-sm tracking-wider uppercase mt-auto leading-snug hidden">CENTRAL<br/>BANANAS</h3>
+</div>
+<div class="flip-card-back absolute w-full h-full bg-[#f4c430] rounded-xl flex flex-col items-center justify-center p-6 text-center">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="CENTRAL BANANAS logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujuKBcJf6qC3tsE55R4NsqLCmxha-NIulOmI3LWs48kJPvqoEj1WWMVbLAkwD2osv61sXZgt9QJBxmQ5oeGB43TstyyOwKAvMLlilX1jb43o9YsAwSZ3D3MA17Z3amOVFYnwmSGUYiuoD2tmjCBiA46HU5uvUseHZn2Ix6W49liX3z85SoHJR3_KxB02ROKOLTZoW1pL11LHmc85umYTE8slMLfn0ySgb6A42WIHGzqz11akGSRT1bAeTFMY7GEFH4efrEoNav11g"/></div>
+<span class="text-white font-label-caps text-[10px] tracking-widest px-3 py-1 border border-white/30 rounded">BANANA</span>
+</div>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="grid-item flip-card brand-card cursor-pointer w-full aspect-[3/4] rounded-xl shadow-sm relative group sm:w-[calc(50%-12px)] md:w-[calc(25%-18px)]" data-category="banana">
+<div class="flip-card-inner w-full h-full relative rounded-xl shadow-sm">
+<div class="flip-card-front absolute w-full h-full bg-[#13355c] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="DEL SOL logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhX2eFW3MmOUySNT1JsuFBupiGc_0c-WMYfDIw8MpBihAzyoEjwsXktLJwkRU1gYa6QMhuxkFjdpOAaSZ7tj4hMA_iZfIYlNSHb5XivMyLCYWwnKxsI4JTJ72px4Z7N_WiJZtpI_mxGxoQyX_L9bL_h-ts8Zu2vNKEC5acrwuLoPhV0KMjh7bNkUT3wASVnVY4eLeqGVkSKySp0noY6J7jlj6a4vVfL_IBIwQCbAWGP5bmeQ9MtkIlKKHw90PXVR90AdtF-bjewww"/></div>
+<h3 class="text-white font-serif text-lg tracking-wider uppercase mt-auto hidden">DEL SOL</h3>
+</div>
+<div class="flip-card-back absolute w-full h-full bg-[#13355c] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="DEL SOL logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhX2eFW3MmOUySNT1JsuFBupiGc_0c-WMYfDIw8MpBihAzyoEjwsXktLJwkRU1gYa6QMhuxkFjdpOAaSZ7tj4hMA_iZfIYlNSHb5XivMyLCYWwnKxsI4JTJ72px4Z7N_WiJZtpI_mxGxoQyX_L9bL_h-ts8Zu2vNKEC5acrwuLoPhV0KMjh7bNkUT3wASVnVY4eLeqGVkSKySp0noY6J7jlj6a4vVfL_IBIwQCbAWGP5bmeQ9MtkIlKKHw90PXVR90AdtF-bjewww"/></div>
+<span class="text-white font-label-caps text-[10px] tracking-widest px-3 py-1 border border-white/30 rounded">BANANA</span>
+</div>
+</div>
+</div>
+<div class="grid-item flip-card brand-card cursor-pointer w-full aspect-[3/4] rounded-xl shadow-sm relative group sm:w-[calc(50%-12px)] md:w-[calc(25%-18px)]" data-category="pineapple">
+<div class="flip-card-inner w-full h-full relative rounded-xl shadow-sm">
+<div class="flip-card-front absolute w-full h-full bg-[#2d8a3a] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="AMBAR logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugwYWgj-TmQwUefRzOFmL6zPtaPOSQp8HL3uEFjWogWM2zyv04XuOVtBHhPWppA3SCIKBBcI-wNjTRgZJ4WUqVSpopwLZhUMJF81AYlWnTONpWnbMBFwsse_vPOHYaLEUecLcA_ePVVu6WUp0PepDhQ5vzeTqLC7E1f_xrwUedHD5nFYqkPfuOyX-M946J5SgeJ-Mb_rsaasNP5Cc_20xUp0Nwpm_Sg4JLnM0E4q0AtaJ0HH4g4cWH3HacqMc6zY_9JBSWsHNTxJw"/></div>
+<h3 class="text-[#d4af37] font-serif text-lg tracking-wider uppercase mt-auto hidden">AMBAR</h3>
+</div>
+<div class="flip-card-back absolute w-full h-full bg-[#2d8a3a] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="AMBAR logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugwYWgj-TmQwUefRzOFmL6zPtaPOSQp8HL3uEFjWogWM2zyv04XuOVtBHhPWppA3SCIKBBcI-wNjTRgZJ4WUqVSpopwLZhUMJF81AYlWnTONpWnbMBFwsse_vPOHYaLEUecLcA_ePVVu6WUp0PepDhQ5vzeTqLC7E1f_xrwUedHD5nFYqkPfuOyX-M946J5SgeJ-Mb_rsaasNP5Cc_20xUp0Nwpm_Sg4JLnM0E4q0AtaJ0HH4g4cWH3HacqMc6zY_9JBSWsHNTxJw"/></div>
+<span class="text-white font-label-caps text-[10px] tracking-widest px-3 py-1 border border-white/30 rounded">PINEAPPLE</span>
+</div>
+</div>
+</div>
+<div class="grid-item flip-card brand-card cursor-pointer w-full aspect-[3/4] rounded-xl shadow-sm relative group sm:w-[calc(50%-12px)] md:w-[calc(25%-18px)]" data-category="banana">
+<div class="flip-card-inner w-full h-full relative rounded-xl shadow-sm">
+<div class="flip-card-front absolute w-full h-full bg-[#faf6ee] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="UNOBAN logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ug9Obc71KQHHW5MLLjEhZIRrezpOqxdxXcZMIR1d2QWy4xlNj0MocTpUy6GE5uWsWRjHzayTi_gcBz8hL1lsmNcIjN8fnMKP6XH9F70u_SaBzEJMr4TFQIJv83_mEnangsFzXpeF1Td0T8N6mlhoKbwrfOk5C6i7MiUhZKbSYflsh5RRlcSp4BKmKQpTaVheLNt9VEWG7casSSBQZxjrqQVsjkZU9RERuNQx9_oinx7YFC7I1rCrWagEyFSfBSLadlWJQh76gywzg"/></div>
+<h3 class="text-white font-serif text-lg tracking-wider uppercase mt-auto hidden">UNOBAN</h3>
+</div>
+<div class="flip-card-back absolute w-full h-full bg-[#faf6ee] rounded-xl flex flex-col items-center justify-center p-6">
+<div class="w-full flex-grow flex items-center justify-center p-4"><img alt="UNOBAN logo" class="max-h-full max-w-full object-contain w-3/4 h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ug9Obc71KQHHW5MLLjEhZIRrezpOqxdxXcZMIR1d2QWy4xlNj0MocTpUy6GE5uWsWRjHzayTi_gcBz8hL1lsmNcIjN8fnMKP6XH9F70u_SaBzEJMr4TFQIJv83_mEnangsFzXpeF1Td0T8N6mlhoKbwrfOk5C6i7MiUhZKbSYflsh5RRlcSp4BKmKQpTaVheLNt9VEWG7casSSBQZxjrqQVsjkZU9RERuNQx9_oinx7YFC7I1rCrWagEyFSfBSLadlWJQh76gywzg"/></div>
+<span class="text-[#13355c] font-label-caps text-[10px] tracking-widest px-3 py-1 border border-[#13355c]/30 rounded">BANANA</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Two Crops Section -->
+<section class="w-full bg-[#faf6ee] py-[100px] px-8">
+<div class="max-w-[1280px] mx-auto">
+<!-- Header -->
+<div class="flex flex-col items-center text-center mb-16">
+<span class="text-[#e8593a] font-label-caps text-[12px] uppercase tracking-[0.15em] mb-4 font-semibold">
+                WHAT WE EXPORT
+            </span>
+<h2 class="font-serif text-[#13355c] text-[42px] leading-[1.2]" style="font-family: 'Playfair Display', serif;">
+                Two crops. Built to spec.
+            </h2>
+</div>
+<!-- Row 1: Cavendish -->
+<div class="flex flex-col md:flex-row items-center gap-12 mb-20">
+<!-- Image Left -->
+<div class="w-full md:w-[55%] aspect-[4/3] rounded-xl overflow-hidden shadow-md">
+<img alt="Green Cavendish bunches in plantation" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfBJHbVnWu3GVpclJQYW27fakRJ2iQDqJFZPn7uc617UZxjf2wfxa-EqKYtmutXtSrG2VRQWn8MJetidPMymOf7WQmr-AIOCa-lI7npxu4h0rkbGee-UBKeOo-N1t92JgLO8_1QM-NGyVYs4pxxw8-vzpvivvQ0Q0VTG_YFDLcfg0OT9dFtmkPZKN0r4BDmLsZqc0uRVfpbsGzLgSjkz48CDLl5ZT-4Sa3TKyvWwgupKxVgJ9GZKkKvIiQPvpaIHxpU4yHB75fty8"/>
+</div>
+<!-- Content Right -->
+<div class="w-full md:w-[45%] text-[#13355c]">
+<span class="text-[#e8593a] font-label-caps text-[12px] uppercase tracking-[0.15em] mb-4 block font-semibold">
+                    PRIMARY CROP
+                </span>
+<h3 class="font-serif text-3xl mb-4" style="font-family: 'Playfair Display', serif;">Cavendish Banana</h3>
+<p class="font-body-md text-slate-700 mb-6 leading-relaxed">Our flagship product. Grown across direct production points in Costa Rica, Guatemala, and Venezuela, with partner fincas rounding out year-round supply.</p>
+<ul class="space-y-3 font-body-md text-sm border-t border-[#13355c]/10 pt-6">
+<li class="flex"><strong class="w-32 font-semibold flex-shrink-0">VARIETY:</strong> <span>Cavendish</span></li>
+<li class="flex"><strong class="w-32 font-semibold flex-shrink-0">CALIBRES:</strong> <span>13 – 17</span></li>
+<li class="flex"><strong class="w-32 font-semibold flex-shrink-0">BOX WEIGHTS:</strong> <span>18.14 / 19 / 19.5 kg</span></li>
+<li class="flex"><strong class="w-32 font-semibold flex-shrink-0">ORIGINS:</strong> <span>Costa Rica · Guatemala · Venezuela</span></li>
+<li class="flex"><strong class="w-32 font-semibold flex-shrink-0">AVAILABILITY:</strong> <span>Year-round</span></li>
+</ul>
+</div>
+</div>
+<!-- Row 2: Pineapple -->
+<div class="flex flex-col md:flex-row-reverse items-center gap-12">
+<!-- Image Right -->
+<div class="w-full md:w-[55%] aspect-[4/3] rounded-xl overflow-hidden shadow-md">
+<img alt="Close-up of freshly harvested MD2 pineapples showing rich texture and vibrant colors" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiDek-FXPlnltk4FA4WbwGu5aiPNf1kxA9NrbGVt2w44nIna-cIDHalpmtABody6ykCFADGwaylrELtWT3jQ14qkKDOe25p10zbf6ie5ZAkOsRYmM3y2eXySEUyxh1Bc3P8yqxXi8PQtjXGjuAD8UooSA2ma2pOCKf5J3iV14LiVwlHnvt3a5OpMO04iI9LSJbhgTFwcuSzvya-lR3M5KO5OFrPLYX68VVY1vS4dGb0jrNQC6MVR2j_JhAMl-v3iqplm019AkuPHA"/>
+</div>
+<!-- Content Left -->
+<div class="w-full md:w-[45%] text-[#13355c]">
+<span class="text-[#e8593a] font-label-caps text-[12px] uppercase tracking-[0.15em] mb-4 block font-semibold">
+                    SPECIALTY CROP
+                </span>
+<h3 class="font-serif text-3xl mb-4" style="font-family: 'Playfair Display', serif;">MD2 Pineapple</h3>
+<p class="font-body-md text-slate-700 mb-6 leading-relaxed">High-Brix MD2 pineapples grown exclusively in Costa Rica's tropical lowlands. Tight calibration, consistent sugar profile, and clean retail presentation.</p>
+<ul class="space-y-3 font-body-md text-sm border-t border-[#13355c]/10 pt-6">
+<li class="flex"><strong class="w-32 font-semibold flex-shrink-0">VARIETY:</strong> <span>MD2 (Golden)</span></li>
+<li class="flex"><strong class="w-32 font-semibold flex-shrink-0">PRESENTATIONS:</strong> <span>5 / 6 / 7 / 8 / 9 / 10</span></li>
+<li class="flex"><strong class="w-32 font-semibold flex-shrink-0">ORIGIN:</strong> <span>Costa Rica</span></li>
+<li class="flex"><strong class="w-32 font-semibold flex-shrink-0">AVAILABILITY:</strong> <span>Year-round</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="w-full bg-[#f6f1e7] py-[100px] px-8 border-t border-[#e5dfd3]">
+<div class="max-w-[1280px] mx-auto flex flex-col items-center text-center">
+<span class="text-[#e8593a] font-label-caps text-[12px] uppercase tracking-[0.15em] mb-4 font-semibold">
+    GET IN TOUCH
+</span>
+<h2 class="font-serif text-[#13355c] text-[42px] leading-[1.2] mb-6" style="font-family: 'Playfair Display', serif;">
+    Send us your spec.
+</h2>
+<p class="font-body-md text-slate-500 max-w-[460px] mb-10 leading-relaxed">
+    Tell us your market and volume — we'll come back with availability, pricing, and the right brand.
+</p>
+<a class="font-label-caps text-[12px] tracking-[0.1em] bg-[#13355c] text-white px-10 py-3.5 rounded-sm hover:opacity-90 transition-opacity mb-4 inline-block" href="mailto:notify@agrood.com?subject=Quote%20Request%20-%20Agrood%20Fresh&body=Hello%20Agrood%20Fresh%20team%2C%0A%0AI'd%20like%20to%20request%20a%20quote%20for%3A%0A%0A-%20Product%20(banana%2Fpineapple)%3A%0A-%20Brand%20preference%3A%0A-%20Calibre%2Fpresentation%3A%0A-%20Volume%2Fcontainers%20per%20month%3A%0A-%20Destination%20port%2Fcountry%3A%0A-%20Target%20start%20date%3A%0A%0AContact%20info%3A%0A-%20Company%3A%0A-%20Name%3A%0A-%20Phone%3A%0A%0AThank%20you.">
+    REQUEST A QUOTE
+</a>
+<a class="font-body-md text-slate-500 text-sm hover:text-[#13355c] transition-colors" href="https://wa.me/50683689829" target="_blank" rel="noopener">
+    or WhatsApp +506 8368-9829
+</a>
+</div>
+</section>
+</main>
+<!-- ============ FOOTER ============ -->
+<footer class="w-full bg-[#FCFAF5] border-t border-outline-variant/30 py-8">
+  <div class="max-w-[1440px] mx-auto px-12 flex flex-col md:flex-row justify-between items-center gap-3">
+    <p class="font-body-md text-primary-container text-sm opacity-80">© 2026 Agrood Fresh Company S.R.L.</p>
+    <p class="font-label-caps text-[11px] text-on-surface-variant uppercase tracking-widest">Costa Rica · Guatemala · Venezuela</p>
+  </div>
+</footer>
+</body></html>

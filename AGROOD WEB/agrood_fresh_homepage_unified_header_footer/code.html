@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Agrood Fresh Company</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#b6c4ff",
+                        "on-primary-container": "#91a9ff",
+                        "secondary": "#725c00",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#444651",
+                        "tertiary": "#113028",
+                        "surface-bright": "#fbf9f4",
+                        "on-surface": "#1b1c19",
+                        "outline-variant": "#c5c5d3",
+                        "on-tertiary-fixed": "#012019",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#c8eade",
+                        "primary": "#002371",
+                        "secondary-fixed-dim": "#e9c33c",
+                        "on-primary-fixed": "#00164f",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f2f1ec",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0eee9",
+                        "primary-container": "#1e3a8c",
+                        "inverse-surface": "#30312e",
+                        "outline": "#757683",
+                        "on-secondary-container": "#735d00",
+                        "secondary-container": "#fed74e",
+                        "tertiary-container": "#28463e",
+                        "surface": "#fbf9f4",
+                        "on-error": "#ffffff",
+                        "background": "#fbf9f4",
+                        "on-secondary-fixed-variant": "#564500",
+                        "inverse-primary": "#b6c4ff",
+                        "tertiary-fixed-dim": "#adcec2",
+                        "on-background": "#1b1c19",
+                        "surface-container-low": "#f5f3ee",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#dce1ff",
+                        "on-tertiary-fixed-variant": "#2e4c44",
+                        "surface-container-highest": "#e4e2de",
+                        "on-secondary-fixed": "#231b00",
+                        "on-primary-fixed-variant": "#264193",
+                        "surface-tint": "#4059ac",
+                        "secondary-fixed": "#ffe081",
+                        "surface-container-high": "#eae8e3",
+                        "on-tertiary-container": "#93b3a8",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dbdad5",
+                        "surface-variant": "#e4e2de"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "32px",
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "margin": "64px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Work Sans"],
+                        "headline-md": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-lg": ["Work Sans"],
+                        "headline-xl": ["Noto Serif"],
+                        "body-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(251, 249, 244, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+<style>
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+</style></head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md antialiased relative">
+<!-- ============ HEADER ============ -->
+<header class="absolute top-0 inset-x-0 bg-transparent w-full z-50">
+  <div class="flex justify-between items-center max-w-[1440px] mx-auto px-12 py-12">
+    <a class="flex items-center" href="index.html">
+      <img alt="Agrood Fresh logo" class="h-12 w-auto object-contain" src="../agrood-fresh.png"/>
+      <span class="ml-3 font-headline-md text-headline-md text-white tracking-tight">Agrood Fresh</span>
+    </a>
+    <nav class="hidden md:flex gap-8 items-center">
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="origins.html">ORIGINS</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="portfolio.html">PORTFOLIO</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="markets.html">MARKETS</a>
+      <a class="border-b border-transparent pb-1 font-label-caps text-label-caps uppercase tracking-widest transition-colors duration-300 text-white/90 hover:border-white" href="impact.html">IMPACT</a>
+    </nav>
+    <div class="hidden md:flex gap-4 items-center">
+      <a href="mailto:notify@agrood.com?subject=Portal%20Access%20Request" class="px-6 py-3 border font-label-caps text-label-caps uppercase hover:bg-white/10 transition-colors border-white text-white">Portal</a>
+      <a href="mailto:notify@agrood.com?subject=Inquiry%20-%20Agrood%20Fresh" class="px-6 py-3 text-white border font-label-caps text-label-caps uppercase hover:opacity-90 transition-opacity bg-primary-container border-primary-container">Inquire</a>
+    </div>
+  </div>
+</header>
+<!-- Hero Section -->
+<main class="flex-grow flex flex-col pt-0">
+<section class="relative h-[942px] min-h-[600px] w-full flex flex-col justify-center bg-surface-container-low overflow-hidden">
+<!-- Full bleed image -->
+<img alt="Lush green banana plantation in Costa Rica with morning mist and tropical sunlight breaking through leaves" class="absolute inset-0 w-full h-full object-cover z-0" data-alt="expansive lush green banana plantation field in Costa Rica during early morning golden hour with soft sunlight piercing through the broad leaves, professional agricultural landscape photography, rich greens" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpd7Mtowe61yUaTtWWLFTHPbdD2WajEM7Lo8J1EVNm3QnOEcPEJtVAVwckHpNuTmLyYrP3WbtlTXDh8FgFFSi4ctDSE6TAy5VjIWQ-_77TEQGRZd2WpebO29Lm8bjhyv0-oO2-gBDqEdyw-4Ob2gqc4cCA2wGQPA4FOoVNQ2QQz706viLpT8zAi-MFTDZ7ASoEfF4QoOJrHtOSQmQi79qZZHW3BAhvcYAJWpmzHW9fwUK5Fm48DDBpIumQH5BkgT7WM12pVoLFwEI"/>
+<!-- Gradient overlay for text readability -->
+<div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent z-10"></div>
+<div class="relative z-20 max-w-container-max mx-auto px-margin w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter mt-[10vh]">
+<!-- Main Content -->
+<div class="col-span-1 lg:col-span-8 flex flex-col justify-center">
+<h1 class="font-headline-xl text-headline-xl text-white mb-6 drop-shadow-md">
+                        Agrood Fresh Company
+                    </h1>
+<p class="font-body-lg text-body-lg text-white/90 max-w-2xl mb-8 border-l-2 border-secondary-container pl-6">
+                        Precision in every harvest. Excellence in every delivery.
+                    </p>
+<div class="flex items-center gap-6">
+<a href="mailto:notify@agrood.com?subject=Quote%20Request%20-%20Agrood%20Fresh&body=Hello%20Agrood%20Fresh%20team%2C%0A%0AI'd%20like%20to%20request%20a%20quote%20for%3A%0A%0A-%20Product%20(banana%2Fpineapple)%3A%0A-%20Brand%20preference%3A%0A-%20Calibre%2Fpresentation%3A%0A-%20Volume%2Fcontainers%20per%20month%3A%0A-%20Destination%20port%2Fcountry%3A%0A-%20Target%20start%20date%3A%0A%0AContact%20info%3A%0A-%20Company%3A%0A-%20Name%3A%0A-%20Phone%3A%0A%0AThank%20you." class="bg-[#E8502F] text-white px-8 py-3 font-label-caps uppercase text-sm rounded-DEFAULT hover:opacity-90 transition-opacity inline-block">Request a Quote</a>
+<a class="text-[#fbf9f4] underline underline-offset-4 hover:text-white transition-colors font-body-md" href="portfolio.html">Explore our brands →</a>
+</div>
+</div>
+<!-- Glassmorphism Fact Card -->
+<div class="col-span-1 lg:col-span-4 hidden lg:flex flex-col justify-center">
+<div class="glass-card p-8 rounded-DEFAULT shadow-lg border border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md text-primary-container mb-6 border-b border-outline-variant/50 pb-4">
+                            At a Glance
+                        </h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-container text-3xl" data-icon="public">public</span>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface">15+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Countries</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-container text-3xl" data-icon="sell">sell</span>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface">7</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Brands</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-container text-3xl" data-icon="all_inclusive">all_inclusive</span>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface">Year-round</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Supply</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Certifications & Brands Strip -->
+<section class="bg-surface-bright py-16 border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-margin">
+<div class="text-center mb-12">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+                        Our Certifications &amp; Brands
+                    </h2>
+<div class="w-16 h-px bg-outline-variant mx-auto mt-4 mb-10"></div>
+<div class="flex justify-center gap-12 sm:gap-24 mb-16">
+<div class="flex items-center gap-3">
+<img alt="GLOBALG.A.P. Logo" class="h-10 w-auto object-contain h-8" src="https://lh3.googleusercontent.com/aida/ADBb0uj_Lz2El0qp76JwnntEH6ADgUoG2YpvRPJJRnLO8_mojNYx-ED_hkM_jyqQ8MSuTDGA_gunlalQprbfIrVTsww1MN9sWYIiVHmkqTH0mkdXRX6YWaKVlCED34h5T-J8Q7Sg-Pn6F8hHiyE3NAcmbWA8OfKYL15Haw_rJTjFXI_KAlgwIYXrC3I37IXPmXooTOPf3YS7WSTGnciV8H7W1Uxfw4GMyPj2Qr8qq5AZuZdOEz8ESbLYzDIH2tzSI0qB69VUre4F8pAu"/>
+<span class="font-label-caps text-[14px] text-primary tracking-[0.2em] uppercase">GLOBALG.A.P.</span>
+</div>
+<div class="flex items-center gap-3">
+<img alt="Rainforest Alliance Logo" class="h-10 w-auto object-contain h-8" src="https://lh3.googleusercontent.com/aida/ADBb0ugFVI24doSaBRph602rr11WHNpNLZQ47rtGtXn_kBiWei79dpZzA1pKQxodyUadqB67Blo2CqgiiqmE6XuUIvBjlMlzXv4icAi-4KLtW9XX_MdfShtMHiJZjEMa_tQ36__oOG97Lx6kj-OjvvSjIIIyGpCgNl605vCgnjmwJsTjKlhS75gCU8BU-6Xila_cilF7oYYSwEnVh0mUp1Hw1Dfo_69_ZMI8-PEkHt4Qw6zLqdZSt-ZCdCGR6lY5tYvI0-IQJLv8ooVyaw"/>
+<span class="font-label-caps text-[14px] text-primary tracking-[0.2em] uppercase">Rainforest Alliance</span>
+</div>
+</div>
+</div>
+<div class="relative overflow-hidden w-full flex justify-center">
+<div class="flex flex-wrap justify-center gap-4 sm:gap-8 items-center w-full max-w-5xl">
+<span class="font-label-caps text-[11px] text-primary/70 tracking-[0.2em] uppercase">LIDER</span>
+<span class="text-primary/40 text-xs font-bold">·</span>
+<span class="font-label-caps text-[11px] text-primary/70 tracking-[0.2em] uppercase">VIDABAN</span>
+<span class="text-primary/40 text-xs font-bold">·</span>
+<span class="font-label-caps text-[11px] text-primary/70 tracking-[0.2em] uppercase">CENTRAL</span>
+<span class="text-primary/40 text-xs font-bold">·</span>
+<span class="font-label-caps text-[11px] text-primary/70 tracking-[0.2em] uppercase">DEL SOL</span>
+<span class="text-primary/40 text-xs font-bold">·</span>
+<span class="font-label-caps text-[11px] text-primary/70 tracking-[0.2em] uppercase">UNOBAN</span>
+<span class="text-primary/40 text-xs font-bold">·</span>
+<span class="font-label-caps text-[11px] text-primary/70 tracking-[0.2em] uppercase">DEL SOL PIÑA</span>
+<span class="text-primary/40 text-xs font-bold">·</span>
+<span class="font-label-caps text-[11px] text-primary/70 tracking-[0.2em] uppercase">AMBAR</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- ============ FOOTER ============ -->
+<footer class="w-full bg-[#FCFAF5] border-t border-outline-variant/30 py-8">
+  <div class="max-w-[1440px] mx-auto px-12 flex flex-col md:flex-row justify-between items-center gap-3">
+    <p class="font-body-md text-primary-container text-sm opacity-80">© 2026 Agrood Fresh Company S.R.L.</p>
+    <p class="font-label-caps text-[11px] text-on-surface-variant uppercase tracking-widest">Costa Rica · Guatemala · Venezuela</p>
+  </div>
+</footer>
+</body></html>
